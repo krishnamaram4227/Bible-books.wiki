@@ -1,1 +1,3 @@
-Welcome to the Bible-books wiki!
+1.Genesis
+2.Exodus
+3.
